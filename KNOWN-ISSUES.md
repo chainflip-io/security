@@ -43,3 +43,7 @@ Swaps of protocol fees have no price protection today. Oracle-based protection i
 ## Pre-swap price checks
 
 Just-in-time order books mean that the price available at execution can differ from any price observed beforehand. Pre-swap price checks are therefore unreliable by design, and this is not a vulnerability.
+
+## Aborted Bitcoin broadcasts
+
+Bitcoin transactions are chained: each batch can spend the change output of the previous one before it confirms. If a Bitcoin broadcast is aborted, the transactions that depend on it cannot confirm either, and Bitcoin egress stalls until the aborted transaction is confirmed or the chain is repaired manually. The signed transaction is kept on-chain, so no egress is lost. This is a known limitation.

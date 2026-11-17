@@ -4,6 +4,16 @@ Chainflip Labs is committed to ensuring the security and integrity of the Chainf
 
 This document is the canonical version of the policy. Before submitting, please read it in full together with [KNOWN-ISSUES.md](./KNOWN-ISSUES.md), which lists behaviours that are deliberate design decisions or accepted risks and are not eligible for a reward.
 
+## How to Submit
+
+Send your report by email to **<security@chainflip.io>**. There is no submission form or bug bounty platform, and you don't need to register first.
+
+- **Subject:** `Bug Bounty Submission: [TITLE]`, where [TITLE] is a one-line title of the finding.
+- **Body:** the full report in plain text, covering everything listed under [What a Valid Submission Must Contain](#what-a-valid-submission-must-contain). Attachments are for supporting material only.
+- **One finding per email.**
+
+We will reply by email. Please don't report vulnerabilities in GitHub issues, Discord, Telegram or any other public channel.
+
 ## Scope of the Program
 
 **Our Bug Bounty Program covers the following areas:**
@@ -79,17 +89,9 @@ The report goes in the email body in plain text. Attachments are allowed as supp
 - **Documentation mismatches.** A mismatch between a code comment or document and the code's behaviour is not a vulnerability in itself. Report it as a normal GitHub issue unless it leads to real impact.
 - **Severity.** Severity is assessed by Chainflip Labs against the criteria in this policy. Self-assessed severity is not taken into account.
 
-## Responsible Disclosure
-
-If you discover a potential security vulnerability, please report it to Chainflip Labs as soon as possible by following the responsible disclosure process outlined below:
-
-1. Send an email to <security@chainflip.io> with the subject line "Bug Bounty Submission: [TITLE]", where [TITLE] is the one-line title of the finding.
-2. Put the full report, containing everything listed under [What a Valid Submission Must Contain](#what-a-valid-submission-must-contain), in the email body.
-3. Include any relevant code snippets, proof-of-concept scripts, or tools used to identify the vulnerability. Please conduct a proof of concept before submitting.
-4. Include your contact information for us to reach out to you regarding the issue.
-5. Please be patient while we review the submission.
-
 ## Submission Process
+
+If you discover a potential security vulnerability, please report it as soon as possible, as described in [How to Submit](#how-to-submit).
 
 - **One finding per submission.** Separate findings must go in separate emails. Bundled reports may be returned unassessed.
 - **Response times.** We aim to acknowledge submissions within 1 business day and to complete an initial assessment within 3 business days, depending on severity and workload. The full process, up to a payment decision, can take longer. Follow-ups sent before then will not be answered and do not speed up the review.
@@ -152,4 +154,4 @@ For any questions or to report security vulnerabilities, please contact us at <s
 
 By participating in the Bug Bounty Program, you acknowledge that you have read and agree to these terms and conditions. Your cooperation in helping us improve our security is greatly appreciated. Thank you for contributing to the safety of our products and services.
 
-Last updated: 5 November 2026
+Last updated: 17 November 2026

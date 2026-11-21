@@ -140,9 +140,9 @@ Chainflip Labs commits not to pursue legal action against security researchers w
 
 ## Safe Harbour for Returning Assets
 
-If any security researcher or ethical hacker should decide to exploit a found vulnerability to extract tokens or assets from the protocol in order to safeguard them from malicious parties, we strongly encourage that party to notify us immediately, and hereby confirm that our safe-return address for the Governance Council at Chainflip Labs is `0x38a4BCC04f5136e6408589A440F495D7AD0F34DB`.
+If any security researcher or ethical hacker should decide to exploit a found vulnerability to extract tokens or assets from the protocol in order to safeguard them from malicious parties, we strongly encourage that party to notify us immediately, and hereby confirm that our safe-return address for the Governance Council at Chainflip Labs is `0x38a4BCC04f5136e6408589A440F495D7AD0F34DB`. We also confirm the Bitcoin safe return address of `bc1qux4nruxvwfxyv2n5d4fw0a363d4lxn5f45rats`.
 
-Any party that sends safeguarded assets back to the Governance Council will be protected under no-legal-action rights and shall be rewarded for safeguarding exploitable assets.
+Any party that sends safeguarded assets back to the Governance Council will be protected under no-legal-action rights and shall be rewarded with a percentage of the secured assets for safeguarding exploitable assets.
 
 ## Program Changes
 

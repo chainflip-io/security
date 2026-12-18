@@ -14,6 +14,10 @@ Send your report by email to **<security@chainflip.io>**. There is no submission
 
 We will reply by email. Please don't report vulnerabilities in GitHub issues, Discord, Telegram or any other public channel.
 
+## Temporarily Out of Scope: Lending, Boost and Trading Strategies
+
+Lending, boost and trading strategies are currently switched off on mainnet. Until further notice, we are not accepting submissions related to these features, and no rewards will be paid for them. This page will be updated when they are back in scope.
+
 ## Scope of the Program
 
 **Our Bug Bounty Program covers the following areas:**
@@ -34,6 +38,7 @@ Disclosures related to the above will be taken seriously, but only if they can b
 - Denial of service (DoS) attacks. This includes ANY attack which causes service disruption until fixed but no financial benefit to the attacker (such as engine or node panics).
 - Issues already reported by another researcher or identified internally.
 - Deliberate design trade-offs and accepted risks listed in [KNOWN-ISSUES.md](./KNOWN-ISSUES.md).
+- Lending, boost and trading strategies, while they are switched off on mainnet (see [above](#temporarily-out-of-scope-lending-boost-and-trading-strategies)).
 - Scenarios that require a compromised or malicious governance key, aggregate key, or a supermajority of validators. These are trusted parties.
 - Configuration or network exposure of nodes, Broker APIs or LP APIs run by third parties. Securing these is the operator's responsibility.
 - Reorgs on external chains deeper than the configured safety margins, or transactions that reappear on an external chain after the deduplication window. Margins are chosen so that this is very unlikely, and it cannot be fully protected against.
@@ -154,4 +159,4 @@ For any questions or to report security vulnerabilities, please contact us at <s
 
 By participating in the Bug Bounty Program, you acknowledge that you have read and agree to these terms and conditions. Your cooperation in helping us improve our security is greatly appreciated. Thank you for contributing to the safety of our products and services.
 
-Last updated: 17 November 2026
+Last updated: 18 December 2026
